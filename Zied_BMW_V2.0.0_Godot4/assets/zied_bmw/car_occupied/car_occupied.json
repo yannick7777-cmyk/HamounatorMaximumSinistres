@@ -1,0 +1,43 @@
+{
+  "animation": "car_occupied",
+  "fps": 1,
+  "loop": false,
+  "frame_size": [
+    1088,
+    554
+  ],
+  "atlas_size": [
+    1088,
+    554
+  ],
+  "pivot": [
+    544,
+    501
+  ],
+  "godot_offset": [
+    0.0,
+    -224.0
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "region": [
+        0,
+        0,
+        1088,
+        554
+      ],
+      "file": "frames/car_occupied_00.png",
+      "alpha_bounds": [
+        64,
+        153,
+        1024,
+        503
+      ]
+    }
+  ],
+  "group": "vehicle",
+  "atlas": "res://assets/zied_bmw/car_occupied/car_occupied.png",
+  "persistent_frame": null,
+  "on_finished": null
+}

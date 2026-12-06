@@ -1,0 +1,123 @@
+{
+  "animation": "damage_heavy",
+  "fps": 12,
+  "loop": false,
+  "frame_size": [
+    1088,
+    554
+  ],
+  "atlas_size": [
+    3264,
+    1108
+  ],
+  "pivot": [
+    544,
+    501
+  ],
+  "godot_offset": [
+    0.0,
+    -224.0
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "region": [
+        0,
+        0,
+        1088,
+        554
+      ],
+      "file": "frames/damage_heavy_00.png",
+      "alpha_bounds": [
+        64,
+        153,
+        1024,
+        503
+      ]
+    },
+    {
+      "index": 1,
+      "region": [
+        1088,
+        0,
+        1088,
+        554
+      ],
+      "file": "frames/damage_heavy_01.png",
+      "alpha_bounds": [
+        64,
+        153,
+        1024,
+        503
+      ]
+    },
+    {
+      "index": 2,
+      "region": [
+        2176,
+        0,
+        1088,
+        554
+      ],
+      "file": "frames/damage_heavy_02.png",
+      "alpha_bounds": [
+        64,
+        153,
+        1024,
+        503
+      ]
+    },
+    {
+      "index": 3,
+      "region": [
+        0,
+        554,
+        1088,
+        554
+      ],
+      "file": "frames/damage_heavy_03.png",
+      "alpha_bounds": [
+        64,
+        153,
+        1024,
+        503
+      ]
+    },
+    {
+      "index": 4,
+      "region": [
+        1088,
+        554,
+        1088,
+        554
+      ],
+      "file": "frames/damage_heavy_04.png",
+      "alpha_bounds": [
+        64,
+        153,
+        1024,
+        503
+      ]
+    },
+    {
+      "index": 5,
+      "region": [
+        2176,
+        554,
+        1088,
+        554
+      ],
+      "file": "frames/damage_heavy_05.png",
+      "alpha_bounds": [
+        64,
+        153,
+        1024,
+        503
+      ]
+    }
+  ],
+  "group": "vehicle",
+  "atlas": "res://assets/zied_bmw/damage_heavy/damage_heavy.png",
+  "persistent_frame": 5,
+  "on_finished": null
+}

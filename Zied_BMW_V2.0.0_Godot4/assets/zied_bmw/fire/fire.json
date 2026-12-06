@@ -1,0 +1,219 @@
+{
+  "animation": "fire",
+  "fps": 18,
+  "loop": true,
+  "frame_size": [
+    512,
+    512
+  ],
+  "atlas_size": [
+    2048,
+    1536
+  ],
+  "pivot": [
+    256,
+    480
+  ],
+  "godot_offset": [
+    0.0,
+    -224.0
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "region": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "file": "frames/fire_00.png",
+      "alpha_bounds": [
+        151,
+        312,
+        362,
+        480
+      ]
+    },
+    {
+      "index": 1,
+      "region": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "file": "frames/fire_01.png",
+      "alpha_bounds": [
+        143,
+        269,
+        369,
+        480
+      ]
+    },
+    {
+      "index": 2,
+      "region": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "file": "frames/fire_02.png",
+      "alpha_bounds": [
+        141,
+        214,
+        372,
+        480
+      ]
+    },
+    {
+      "index": 3,
+      "region": [
+        1536,
+        0,
+        512,
+        512
+      ],
+      "file": "frames/fire_03.png",
+      "alpha_bounds": [
+        131,
+        175,
+        381,
+        480
+      ]
+    },
+    {
+      "index": 4,
+      "region": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "file": "frames/fire_04.png",
+      "alpha_bounds": [
+        122,
+        159,
+        390,
+        480
+      ]
+    },
+    {
+      "index": 5,
+      "region": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "file": "frames/fire_05.png",
+      "alpha_bounds": [
+        115,
+        146,
+        398,
+        480
+      ]
+    },
+    {
+      "index": 6,
+      "region": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "file": "frames/fire_06.png",
+      "alpha_bounds": [
+        119,
+        155,
+        393,
+        480
+      ]
+    },
+    {
+      "index": 7,
+      "region": [
+        1536,
+        512,
+        512,
+        512
+      ],
+      "file": "frames/fire_07.png",
+      "alpha_bounds": [
+        126,
+        175,
+        386,
+        480
+      ]
+    },
+    {
+      "index": 8,
+      "region": [
+        0,
+        1024,
+        512,
+        512
+      ],
+      "file": "frames/fire_08.png",
+      "alpha_bounds": [
+        131,
+        167,
+        382,
+        480
+      ]
+    },
+    {
+      "index": 9,
+      "region": [
+        512,
+        1024,
+        512,
+        512
+      ],
+      "file": "frames/fire_09.png",
+      "alpha_bounds": [
+        132,
+        196,
+        380,
+        480
+      ]
+    },
+    {
+      "index": 10,
+      "region": [
+        1024,
+        1024,
+        512,
+        512
+      ],
+      "file": "frames/fire_10.png",
+      "alpha_bounds": [
+        138,
+        237,
+        374,
+        480
+      ]
+    },
+    {
+      "index": 11,
+      "region": [
+        1536,
+        1024,
+        512,
+        512
+      ],
+      "file": "frames/fire_11.png",
+      "alpha_bounds": [
+        140,
+        287,
+        372,
+        480
+      ]
+    }
+  ],
+  "group": "effects",
+  "atlas": "res://assets/zied_bmw/fire/fire.png",
+  "persistent_frame": null,
+  "on_finished": null
+}

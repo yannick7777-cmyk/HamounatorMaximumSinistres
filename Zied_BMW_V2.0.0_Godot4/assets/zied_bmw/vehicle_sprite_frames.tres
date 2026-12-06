@@ -1,0 +1,532 @@
+[gd_resource type="SpriteFrames" load_steps=112 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/car_empty/car_empty.png" id="1"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/car_occupied/car_occupied.png" id="2"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/car_idle/car_idle.png" id="3"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/car_drive/car_drive.png" id="4"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/car_accel/car_accel.png" id="5"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/car_brake/car_brake.png" id="6"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/car_reverse/car_reverse.png" id="7"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/driver_exit/driver_exit.png" id="8"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/driver_enter/driver_enter.png" id="9"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/damage_light/damage_light.png" id="10"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/damage_medium/damage_medium.png" id="11"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/damage_heavy/damage_heavy.png" id="12"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/wreck_idle/wreck_idle.png" id="13"]
+
+[sub_resource type="AtlasTexture" id="car_empty_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_occupied_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_idle_0"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_idle_1"]
+atlas = ExtResource("3")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_idle_2"]
+atlas = ExtResource("3")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_idle_3"]
+atlas = ExtResource("3")
+region = Rect2(3264, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_idle_4"]
+atlas = ExtResource("3")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_idle_5"]
+atlas = ExtResource("3")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_idle_6"]
+atlas = ExtResource("3")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_idle_7"]
+atlas = ExtResource("3")
+region = Rect2(3264, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_0"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_1"]
+atlas = ExtResource("4")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_2"]
+atlas = ExtResource("4")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_3"]
+atlas = ExtResource("4")
+region = Rect2(3264, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_4"]
+atlas = ExtResource("4")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_5"]
+atlas = ExtResource("4")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_6"]
+atlas = ExtResource("4")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_7"]
+atlas = ExtResource("4")
+region = Rect2(3264, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_8"]
+atlas = ExtResource("4")
+region = Rect2(0, 1108, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_9"]
+atlas = ExtResource("4")
+region = Rect2(1088, 1108, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_10"]
+atlas = ExtResource("4")
+region = Rect2(2176, 1108, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_drive_11"]
+atlas = ExtResource("4")
+region = Rect2(3264, 1108, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_accel_0"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_accel_1"]
+atlas = ExtResource("5")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_accel_2"]
+atlas = ExtResource("5")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_accel_3"]
+atlas = ExtResource("5")
+region = Rect2(3264, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_accel_4"]
+atlas = ExtResource("5")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_accel_5"]
+atlas = ExtResource("5")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_accel_6"]
+atlas = ExtResource("5")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_accel_7"]
+atlas = ExtResource("5")
+region = Rect2(3264, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_brake_0"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_brake_1"]
+atlas = ExtResource("6")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_brake_2"]
+atlas = ExtResource("6")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_brake_3"]
+atlas = ExtResource("6")
+region = Rect2(3264, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_brake_4"]
+atlas = ExtResource("6")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_brake_5"]
+atlas = ExtResource("6")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_brake_6"]
+atlas = ExtResource("6")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_brake_7"]
+atlas = ExtResource("6")
+region = Rect2(3264, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_0"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_1"]
+atlas = ExtResource("7")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_2"]
+atlas = ExtResource("7")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_3"]
+atlas = ExtResource("7")
+region = Rect2(3264, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_4"]
+atlas = ExtResource("7")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_5"]
+atlas = ExtResource("7")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_6"]
+atlas = ExtResource("7")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_7"]
+atlas = ExtResource("7")
+region = Rect2(3264, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_8"]
+atlas = ExtResource("7")
+region = Rect2(0, 1108, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_9"]
+atlas = ExtResource("7")
+region = Rect2(1088, 1108, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_10"]
+atlas = ExtResource("7")
+region = Rect2(2176, 1108, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="car_reverse_11"]
+atlas = ExtResource("7")
+region = Rect2(3264, 1108, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_0"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_1"]
+atlas = ExtResource("8")
+region = Rect2(1088, 0, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_2"]
+atlas = ExtResource("8")
+region = Rect2(2176, 0, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_3"]
+atlas = ExtResource("8")
+region = Rect2(3264, 0, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_4"]
+atlas = ExtResource("8")
+region = Rect2(0, 810, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_5"]
+atlas = ExtResource("8")
+region = Rect2(1088, 810, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_6"]
+atlas = ExtResource("8")
+region = Rect2(2176, 810, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_7"]
+atlas = ExtResource("8")
+region = Rect2(3264, 810, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_8"]
+atlas = ExtResource("8")
+region = Rect2(0, 1620, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_9"]
+atlas = ExtResource("8")
+region = Rect2(1088, 1620, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_10"]
+atlas = ExtResource("8")
+region = Rect2(2176, 1620, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_exit_11"]
+atlas = ExtResource("8")
+region = Rect2(3264, 1620, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_0"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_1"]
+atlas = ExtResource("9")
+region = Rect2(1088, 0, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_2"]
+atlas = ExtResource("9")
+region = Rect2(2176, 0, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_3"]
+atlas = ExtResource("9")
+region = Rect2(3264, 0, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_4"]
+atlas = ExtResource("9")
+region = Rect2(0, 810, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_5"]
+atlas = ExtResource("9")
+region = Rect2(1088, 810, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_6"]
+atlas = ExtResource("9")
+region = Rect2(2176, 810, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_7"]
+atlas = ExtResource("9")
+region = Rect2(3264, 810, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_8"]
+atlas = ExtResource("9")
+region = Rect2(0, 1620, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_9"]
+atlas = ExtResource("9")
+region = Rect2(1088, 1620, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_10"]
+atlas = ExtResource("9")
+region = Rect2(2176, 1620, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="driver_enter_11"]
+atlas = ExtResource("9")
+region = Rect2(3264, 1620, 1088, 810)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_light_0"]
+atlas = ExtResource("10")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_light_1"]
+atlas = ExtResource("10")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_light_2"]
+atlas = ExtResource("10")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_light_3"]
+atlas = ExtResource("10")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_light_4"]
+atlas = ExtResource("10")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_light_5"]
+atlas = ExtResource("10")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_medium_0"]
+atlas = ExtResource("11")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_medium_1"]
+atlas = ExtResource("11")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_medium_2"]
+atlas = ExtResource("11")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_medium_3"]
+atlas = ExtResource("11")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_medium_4"]
+atlas = ExtResource("11")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_medium_5"]
+atlas = ExtResource("11")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_heavy_0"]
+atlas = ExtResource("12")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_heavy_1"]
+atlas = ExtResource("12")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_heavy_2"]
+atlas = ExtResource("12")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_heavy_3"]
+atlas = ExtResource("12")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_heavy_4"]
+atlas = ExtResource("12")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="damage_heavy_5"]
+atlas = ExtResource("12")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="wreck_idle_0"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="wreck_idle_1"]
+atlas = ExtResource("13")
+region = Rect2(1088, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="wreck_idle_2"]
+atlas = ExtResource("13")
+region = Rect2(2176, 0, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="wreck_idle_3"]
+atlas = ExtResource("13")
+region = Rect2(0, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="wreck_idle_4"]
+atlas = ExtResource("13")
+region = Rect2(1088, 554, 1088, 554)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="wreck_idle_5"]
+atlas = ExtResource("13")
+region = Rect2(2176, 554, 1088, 554)
+filter_clip = true
+
+[resource]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("car_empty_0")}], "loop": false, "name": &"car_empty", "speed": 1.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("car_occupied_0")}], "loop": false, "name": &"car_occupied", "speed": 1.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("car_idle_0")}, {"duration": 1.0, "texture": SubResource("car_idle_1")}, {"duration": 1.0, "texture": SubResource("car_idle_2")}, {"duration": 1.0, "texture": SubResource("car_idle_3")}, {"duration": 1.0, "texture": SubResource("car_idle_4")}, {"duration": 1.0, "texture": SubResource("car_idle_5")}, {"duration": 1.0, "texture": SubResource("car_idle_6")}, {"duration": 1.0, "texture": SubResource("car_idle_7")}], "loop": true, "name": &"car_idle", "speed": 8.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("car_drive_0")}, {"duration": 1.0, "texture": SubResource("car_drive_1")}, {"duration": 1.0, "texture": SubResource("car_drive_2")}, {"duration": 1.0, "texture": SubResource("car_drive_3")}, {"duration": 1.0, "texture": SubResource("car_drive_4")}, {"duration": 1.0, "texture": SubResource("car_drive_5")}, {"duration": 1.0, "texture": SubResource("car_drive_6")}, {"duration": 1.0, "texture": SubResource("car_drive_7")}, {"duration": 1.0, "texture": SubResource("car_drive_8")}, {"duration": 1.0, "texture": SubResource("car_drive_9")}, {"duration": 1.0, "texture": SubResource("car_drive_10")}, {"duration": 1.0, "texture": SubResource("car_drive_11")}], "loop": true, "name": &"car_drive", "speed": 24.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("car_accel_0")}, {"duration": 1.0, "texture": SubResource("car_accel_1")}, {"duration": 1.0, "texture": SubResource("car_accel_2")}, {"duration": 1.0, "texture": SubResource("car_accel_3")}, {"duration": 1.0, "texture": SubResource("car_accel_4")}, {"duration": 1.0, "texture": SubResource("car_accel_5")}, {"duration": 1.0, "texture": SubResource("car_accel_6")}, {"duration": 1.0, "texture": SubResource("car_accel_7")}], "loop": false, "name": &"car_accel", "speed": 16.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("car_brake_0")}, {"duration": 1.0, "texture": SubResource("car_brake_1")}, {"duration": 1.0, "texture": SubResource("car_brake_2")}, {"duration": 1.0, "texture": SubResource("car_brake_3")}, {"duration": 1.0, "texture": SubResource("car_brake_4")}, {"duration": 1.0, "texture": SubResource("car_brake_5")}, {"duration": 1.0, "texture": SubResource("car_brake_6")}, {"duration": 1.0, "texture": SubResource("car_brake_7")}], "loop": false, "name": &"car_brake", "speed": 16.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("car_reverse_0")}, {"duration": 1.0, "texture": SubResource("car_reverse_1")}, {"duration": 1.0, "texture": SubResource("car_reverse_2")}, {"duration": 1.0, "texture": SubResource("car_reverse_3")}, {"duration": 1.0, "texture": SubResource("car_reverse_4")}, {"duration": 1.0, "texture": SubResource("car_reverse_5")}, {"duration": 1.0, "texture": SubResource("car_reverse_6")}, {"duration": 1.0, "texture": SubResource("car_reverse_7")}, {"duration": 1.0, "texture": SubResource("car_reverse_8")}, {"duration": 1.0, "texture": SubResource("car_reverse_9")}, {"duration": 1.0, "texture": SubResource("car_reverse_10")}, {"duration": 1.0, "texture": SubResource("car_reverse_11")}], "loop": true, "name": &"car_reverse", "speed": 16.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("driver_exit_0")}, {"duration": 1.0, "texture": SubResource("driver_exit_1")}, {"duration": 1.0, "texture": SubResource("driver_exit_2")}, {"duration": 1.0, "texture": SubResource("driver_exit_3")}, {"duration": 1.0, "texture": SubResource("driver_exit_4")}, {"duration": 1.0, "texture": SubResource("driver_exit_5")}, {"duration": 1.0, "texture": SubResource("driver_exit_6")}, {"duration": 1.0, "texture": SubResource("driver_exit_7")}, {"duration": 1.0, "texture": SubResource("driver_exit_8")}, {"duration": 1.0, "texture": SubResource("driver_exit_9")}, {"duration": 1.0, "texture": SubResource("driver_exit_10")}, {"duration": 1.0, "texture": SubResource("driver_exit_11")}], "loop": false, "name": &"driver_exit", "speed": 12.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("driver_enter_0")}, {"duration": 1.0, "texture": SubResource("driver_enter_1")}, {"duration": 1.0, "texture": SubResource("driver_enter_2")}, {"duration": 1.0, "texture": SubResource("driver_enter_3")}, {"duration": 1.0, "texture": SubResource("driver_enter_4")}, {"duration": 1.0, "texture": SubResource("driver_enter_5")}, {"duration": 1.0, "texture": SubResource("driver_enter_6")}, {"duration": 1.0, "texture": SubResource("driver_enter_7")}, {"duration": 1.0, "texture": SubResource("driver_enter_8")}, {"duration": 1.0, "texture": SubResource("driver_enter_9")}, {"duration": 1.0, "texture": SubResource("driver_enter_10")}, {"duration": 1.0, "texture": SubResource("driver_enter_11")}], "loop": false, "name": &"driver_enter", "speed": 12.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("damage_light_0")}, {"duration": 1.0, "texture": SubResource("damage_light_1")}, {"duration": 1.0, "texture": SubResource("damage_light_2")}, {"duration": 1.0, "texture": SubResource("damage_light_3")}, {"duration": 1.0, "texture": SubResource("damage_light_4")}, {"duration": 1.0, "texture": SubResource("damage_light_5")}], "loop": false, "name": &"damage_light", "speed": 12.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("damage_medium_0")}, {"duration": 1.0, "texture": SubResource("damage_medium_1")}, {"duration": 1.0, "texture": SubResource("damage_medium_2")}, {"duration": 1.0, "texture": SubResource("damage_medium_3")}, {"duration": 1.0, "texture": SubResource("damage_medium_4")}, {"duration": 1.0, "texture": SubResource("damage_medium_5")}], "loop": false, "name": &"damage_medium", "speed": 12.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("damage_heavy_0")}, {"duration": 1.0, "texture": SubResource("damage_heavy_1")}, {"duration": 1.0, "texture": SubResource("damage_heavy_2")}, {"duration": 1.0, "texture": SubResource("damage_heavy_3")}, {"duration": 1.0, "texture": SubResource("damage_heavy_4")}, {"duration": 1.0, "texture": SubResource("damage_heavy_5")}], "loop": false, "name": &"damage_heavy", "speed": 12.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("wreck_idle_0")}, {"duration": 1.0, "texture": SubResource("wreck_idle_1")}, {"duration": 1.0, "texture": SubResource("wreck_idle_2")}, {"duration": 1.0, "texture": SubResource("wreck_idle_3")}, {"duration": 1.0, "texture": SubResource("wreck_idle_4")}, {"duration": 1.0, "texture": SubResource("wreck_idle_5")}], "loop": true, "name": &"wreck_idle", "speed": 8.0}]

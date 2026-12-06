@@ -1,0 +1,155 @@
+{
+  "animation": "driver_idle",
+  "fps": 8,
+  "loop": true,
+  "frame_size": [
+    528,
+    768
+  ],
+  "atlas_size": [
+    2112,
+    1536
+  ],
+  "pivot": [
+    264,
+    736
+  ],
+  "godot_offset": [
+    0.0,
+    -352.0
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "region": [
+        0,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_idle_00.png",
+      "alpha_bounds": [
+        183,
+        316,
+        345,
+        736
+      ]
+    },
+    {
+      "index": 1,
+      "region": [
+        528,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_idle_01.png",
+      "alpha_bounds": [
+        179,
+        315,
+        349,
+        736
+      ]
+    },
+    {
+      "index": 2,
+      "region": [
+        1056,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_idle_02.png",
+      "alpha_bounds": [
+        175,
+        310,
+        354,
+        736
+      ]
+    },
+    {
+      "index": 3,
+      "region": [
+        1584,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_idle_03.png",
+      "alpha_bounds": [
+        178,
+        315,
+        350,
+        736
+      ]
+    },
+    {
+      "index": 4,
+      "region": [
+        0,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_idle_04.png",
+      "alpha_bounds": [
+        182,
+        316,
+        347,
+        736
+      ]
+    },
+    {
+      "index": 5,
+      "region": [
+        528,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_idle_05.png",
+      "alpha_bounds": [
+        183,
+        316,
+        346,
+        736
+      ]
+    },
+    {
+      "index": 6,
+      "region": [
+        1056,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_idle_06.png",
+      "alpha_bounds": [
+        185,
+        316,
+        344,
+        736
+      ]
+    },
+    {
+      "index": 7,
+      "region": [
+        1584,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_idle_07.png",
+      "alpha_bounds": [
+        186,
+        316,
+        343,
+        736
+      ]
+    }
+  ],
+  "group": "driver",
+  "atlas": "res://assets/zied_bmw/driver_idle/driver_idle.png",
+  "persistent_frame": null,
+  "on_finished": null
+}

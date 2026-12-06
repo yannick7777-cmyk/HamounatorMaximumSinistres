@@ -1,0 +1,219 @@
+{
+  "animation": "explosion",
+  "fps": 24,
+  "loop": false,
+  "frame_size": [
+    1024,
+    1024
+  ],
+  "atlas_size": [
+    4096,
+    3072
+  ],
+  "pivot": [
+    512,
+    512
+  ],
+  "godot_offset": [
+    0.0,
+    0.0
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "region": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_00.png",
+      "alpha_bounds": [
+        312,
+        451,
+        699,
+        690
+      ]
+    },
+    {
+      "index": 1,
+      "region": [
+        1024,
+        0,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_01.png",
+      "alpha_bounds": [
+        275,
+        351,
+        776,
+        695
+      ]
+    },
+    {
+      "index": 2,
+      "region": [
+        2048,
+        0,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_02.png",
+      "alpha_bounds": [
+        218,
+        281,
+        800,
+        702
+      ]
+    },
+    {
+      "index": 3,
+      "region": [
+        3072,
+        0,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_03.png",
+      "alpha_bounds": [
+        179,
+        197,
+        859,
+        704
+      ]
+    },
+    {
+      "index": 4,
+      "region": [
+        0,
+        1024,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_04.png",
+      "alpha_bounds": [
+        166,
+        115,
+        871,
+        714
+      ]
+    },
+    {
+      "index": 5,
+      "region": [
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_05.png",
+      "alpha_bounds": [
+        167,
+        123,
+        871,
+        715
+      ]
+    },
+    {
+      "index": 6,
+      "region": [
+        2048,
+        1024,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_06.png",
+      "alpha_bounds": [
+        167,
+        113,
+        859,
+        717
+      ]
+    },
+    {
+      "index": 7,
+      "region": [
+        3072,
+        1024,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_07.png",
+      "alpha_bounds": [
+        169,
+        103,
+        867,
+        720
+      ]
+    },
+    {
+      "index": 8,
+      "region": [
+        0,
+        2048,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_08.png",
+      "alpha_bounds": [
+        161,
+        105,
+        859,
+        725
+      ]
+    },
+    {
+      "index": 9,
+      "region": [
+        1024,
+        2048,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_09.png",
+      "alpha_bounds": [
+        172,
+        113,
+        854,
+        724
+      ]
+    },
+    {
+      "index": 10,
+      "region": [
+        2048,
+        2048,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_10.png",
+      "alpha_bounds": [
+        163,
+        141,
+        845,
+        723
+      ]
+    },
+    {
+      "index": 11,
+      "region": [
+        3072,
+        2048,
+        1024,
+        1024
+      ],
+      "file": "frames/explosion_11.png",
+      "alpha_bounds": [
+        206,
+        167,
+        813,
+        719
+      ]
+    }
+  ],
+  "group": "effects",
+  "atlas": "res://assets/zied_bmw/explosion/explosion.png",
+  "persistent_frame": null,
+  "on_finished": null
+}

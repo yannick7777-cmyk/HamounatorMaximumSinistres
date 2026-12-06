@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Script" path="res://assets/zied_bmw/vehicle.gd" id="1"]
+[ext_resource type="SpriteFrames" path="res://assets/zied_bmw/vehicle_sprite_frames.tres" id="2"]
+[ext_resource type="SpriteFrames" path="res://assets/zied_bmw/driver_sprite_frames.tres" id="3"]
+[ext_resource type="SpriteFrames" path="res://assets/zied_bmw/effects_sprite_frames.tres" id="4"]
+[node name="ZiedBMW" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Vehicle" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, 0)
+sprite_frames = ExtResource("2")
+animation = &"car_idle"
+
+[node name="Driver" type="AnimatedSprite2D" parent="."]
+position = Vector2(-220, 0)
+sprite_frames = ExtResource("3")
+animation = &"driver_idle"
+visible = false
+
+[node name="Smoke" type="AnimatedSprite2D" parent="."]
+position = Vector2(-300, -200)
+sprite_frames = ExtResource("4")
+animation = &"smoke"
+visible = false
+
+[node name="Fire" type="AnimatedSprite2D" parent="."]
+position = Vector2(-300, -200)
+sprite_frames = ExtResource("4")
+animation = &"fire"
+visible = false
+
+[node name="Explosion" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -180)
+sprite_frames = ExtResource("4")
+animation = &"explosion"
+visible = false

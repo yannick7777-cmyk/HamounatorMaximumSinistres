@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://assets/zied_bmw/vehicle.tscn" id="1"]
+[ext_resource type="Script" path="res://demo.gd" id="2"]
+[node name="Demo" type="Node2D"]
+script = ExtResource("2")
+[node name="ZiedBMW" parent="." instance=ExtResource("1")]
+position = Vector2(640, 650)
+[node name="Instructions" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 20.0
+text = "1 Idle | 2 Accel | 3 Brake | 4 Reverse | E Enter/Exit | W Walk | S Idle | R Run | D Damage | X Destroy | 0 Reset"

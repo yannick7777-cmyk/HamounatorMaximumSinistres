@@ -1,0 +1,192 @@
+[gd_resource type="SpriteFrames" load_steps=40 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/smoke/smoke.png" id="1"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/fire/fire.png" id="2"]
+
+[ext_resource type="Texture2D" path="res://assets/zied_bmw/explosion/explosion.png" id="3"]
+
+[sub_resource type="AtlasTexture" id="smoke_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_1"]
+atlas = ExtResource("1")
+region = Rect2(512, 0, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_2"]
+atlas = ExtResource("1")
+region = Rect2(1024, 0, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_3"]
+atlas = ExtResource("1")
+region = Rect2(1536, 0, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_4"]
+atlas = ExtResource("1")
+region = Rect2(0, 512, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_5"]
+atlas = ExtResource("1")
+region = Rect2(512, 512, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_6"]
+atlas = ExtResource("1")
+region = Rect2(1024, 512, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_7"]
+atlas = ExtResource("1")
+region = Rect2(1536, 512, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_8"]
+atlas = ExtResource("1")
+region = Rect2(0, 1024, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_9"]
+atlas = ExtResource("1")
+region = Rect2(512, 1024, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_10"]
+atlas = ExtResource("1")
+region = Rect2(1024, 1024, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="smoke_11"]
+atlas = ExtResource("1")
+region = Rect2(1536, 1024, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_1"]
+atlas = ExtResource("2")
+region = Rect2(512, 0, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_2"]
+atlas = ExtResource("2")
+region = Rect2(1024, 0, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_3"]
+atlas = ExtResource("2")
+region = Rect2(1536, 0, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_4"]
+atlas = ExtResource("2")
+region = Rect2(0, 512, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_5"]
+atlas = ExtResource("2")
+region = Rect2(512, 512, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_6"]
+atlas = ExtResource("2")
+region = Rect2(1024, 512, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_7"]
+atlas = ExtResource("2")
+region = Rect2(1536, 512, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_8"]
+atlas = ExtResource("2")
+region = Rect2(0, 1024, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_9"]
+atlas = ExtResource("2")
+region = Rect2(512, 1024, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_10"]
+atlas = ExtResource("2")
+region = Rect2(1024, 1024, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="fire_11"]
+atlas = ExtResource("2")
+region = Rect2(1536, 1024, 512, 512)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_0"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_1"]
+atlas = ExtResource("3")
+region = Rect2(1024, 0, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_2"]
+atlas = ExtResource("3")
+region = Rect2(2048, 0, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_3"]
+atlas = ExtResource("3")
+region = Rect2(3072, 0, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_4"]
+atlas = ExtResource("3")
+region = Rect2(0, 1024, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_5"]
+atlas = ExtResource("3")
+region = Rect2(1024, 1024, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_6"]
+atlas = ExtResource("3")
+region = Rect2(2048, 1024, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_7"]
+atlas = ExtResource("3")
+region = Rect2(3072, 1024, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_8"]
+atlas = ExtResource("3")
+region = Rect2(0, 2048, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_9"]
+atlas = ExtResource("3")
+region = Rect2(1024, 2048, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_10"]
+atlas = ExtResource("3")
+region = Rect2(2048, 2048, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="explosion_11"]
+atlas = ExtResource("3")
+region = Rect2(3072, 2048, 1024, 1024)
+filter_clip = true
+
+[resource]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("smoke_0")}, {"duration": 1.0, "texture": SubResource("smoke_1")}, {"duration": 1.0, "texture": SubResource("smoke_2")}, {"duration": 1.0, "texture": SubResource("smoke_3")}, {"duration": 1.0, "texture": SubResource("smoke_4")}, {"duration": 1.0, "texture": SubResource("smoke_5")}, {"duration": 1.0, "texture": SubResource("smoke_6")}, {"duration": 1.0, "texture": SubResource("smoke_7")}, {"duration": 1.0, "texture": SubResource("smoke_8")}, {"duration": 1.0, "texture": SubResource("smoke_9")}, {"duration": 1.0, "texture": SubResource("smoke_10")}, {"duration": 1.0, "texture": SubResource("smoke_11")}], "loop": true, "name": &"smoke", "speed": 12.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("fire_0")}, {"duration": 1.0, "texture": SubResource("fire_1")}, {"duration": 1.0, "texture": SubResource("fire_2")}, {"duration": 1.0, "texture": SubResource("fire_3")}, {"duration": 1.0, "texture": SubResource("fire_4")}, {"duration": 1.0, "texture": SubResource("fire_5")}, {"duration": 1.0, "texture": SubResource("fire_6")}, {"duration": 1.0, "texture": SubResource("fire_7")}, {"duration": 1.0, "texture": SubResource("fire_8")}, {"duration": 1.0, "texture": SubResource("fire_9")}, {"duration": 1.0, "texture": SubResource("fire_10")}, {"duration": 1.0, "texture": SubResource("fire_11")}], "loop": true, "name": &"fire", "speed": 18.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("explosion_0")}, {"duration": 1.0, "texture": SubResource("explosion_1")}, {"duration": 1.0, "texture": SubResource("explosion_2")}, {"duration": 1.0, "texture": SubResource("explosion_3")}, {"duration": 1.0, "texture": SubResource("explosion_4")}, {"duration": 1.0, "texture": SubResource("explosion_5")}, {"duration": 1.0, "texture": SubResource("explosion_6")}, {"duration": 1.0, "texture": SubResource("explosion_7")}, {"duration": 1.0, "texture": SubResource("explosion_8")}, {"duration": 1.0, "texture": SubResource("explosion_9")}, {"duration": 1.0, "texture": SubResource("explosion_10")}, {"duration": 1.0, "texture": SubResource("explosion_11")}], "loop": false, "name": &"explosion", "speed": 24.0}]

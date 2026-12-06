@@ -1,0 +1,219 @@
+{
+  "animation": "driver_run",
+  "fps": 18,
+  "loop": true,
+  "frame_size": [
+    528,
+    768
+  ],
+  "atlas_size": [
+    2112,
+    2304
+  ],
+  "pivot": [
+    264,
+    736
+  ],
+  "godot_offset": [
+    0.0,
+    -352.0
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "region": [
+        0,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_00.png",
+      "alpha_bounds": [
+        141,
+        314,
+        387,
+        736
+      ]
+    },
+    {
+      "index": 1,
+      "region": [
+        528,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_01.png",
+      "alpha_bounds": [
+        138,
+        314,
+        390,
+        736
+      ]
+    },
+    {
+      "index": 2,
+      "region": [
+        1056,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_02.png",
+      "alpha_bounds": [
+        104,
+        296,
+        424,
+        724
+      ]
+    },
+    {
+      "index": 3,
+      "region": [
+        1584,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_03.png",
+      "alpha_bounds": [
+        64,
+        298,
+        463,
+        712
+      ]
+    },
+    {
+      "index": 4,
+      "region": [
+        0,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_04.png",
+      "alpha_bounds": [
+        32,
+        311,
+        496,
+        711
+      ]
+    },
+    {
+      "index": 5,
+      "region": [
+        528,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_05.png",
+      "alpha_bounds": [
+        86,
+        300,
+        442,
+        726
+      ]
+    },
+    {
+      "index": 6,
+      "region": [
+        1056,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_06.png",
+      "alpha_bounds": [
+        136,
+        312,
+        392,
+        736
+      ]
+    },
+    {
+      "index": 7,
+      "region": [
+        1584,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_07.png",
+      "alpha_bounds": [
+        138,
+        312,
+        390,
+        736
+      ]
+    },
+    {
+      "index": 8,
+      "region": [
+        0,
+        1536,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_08.png",
+      "alpha_bounds": [
+        130,
+        328,
+        397,
+        736
+      ]
+    },
+    {
+      "index": 9,
+      "region": [
+        528,
+        1536,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_09.png",
+      "alpha_bounds": [
+        132,
+        322,
+        396,
+        736
+      ]
+    },
+    {
+      "index": 10,
+      "region": [
+        1056,
+        1536,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_10.png",
+      "alpha_bounds": [
+        148,
+        319,
+        380,
+        736
+      ]
+    },
+    {
+      "index": 11,
+      "region": [
+        1584,
+        1536,
+        528,
+        768
+      ],
+      "file": "frames/driver_run_11.png",
+      "alpha_bounds": [
+        125,
+        316,
+        403,
+        736
+      ]
+    }
+  ],
+  "group": "driver",
+  "atlas": "res://assets/zied_bmw/driver_run/driver_run.png",
+  "persistent_frame": null,
+  "on_finished": null
+}

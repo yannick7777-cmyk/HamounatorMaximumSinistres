@@ -1,0 +1,219 @@
+{
+  "animation": "driver_walk",
+  "fps": 12,
+  "loop": true,
+  "frame_size": [
+    528,
+    768
+  ],
+  "atlas_size": [
+    2112,
+    2304
+  ],
+  "pivot": [
+    264,
+    736
+  ],
+  "godot_offset": [
+    0.0,
+    -352.0
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "region": [
+        0,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_00.png",
+      "alpha_bounds": [
+        200,
+        324,
+        328,
+        736
+      ]
+    },
+    {
+      "index": 1,
+      "region": [
+        528,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_01.png",
+      "alpha_bounds": [
+        175,
+        325,
+        352,
+        736
+      ]
+    },
+    {
+      "index": 2,
+      "region": [
+        1056,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_02.png",
+      "alpha_bounds": [
+        148,
+        326,
+        379,
+        736
+      ]
+    },
+    {
+      "index": 3,
+      "region": [
+        1584,
+        0,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_03.png",
+      "alpha_bounds": [
+        127,
+        328,
+        400,
+        736
+      ]
+    },
+    {
+      "index": 4,
+      "region": [
+        0,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_04.png",
+      "alpha_bounds": [
+        123,
+        328,
+        405,
+        736
+      ]
+    },
+    {
+      "index": 5,
+      "region": [
+        528,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_05.png",
+      "alpha_bounds": [
+        166,
+        328,
+        361,
+        736
+      ]
+    },
+    {
+      "index": 6,
+      "region": [
+        1056,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_06.png",
+      "alpha_bounds": [
+        183,
+        328,
+        345,
+        736
+      ]
+    },
+    {
+      "index": 7,
+      "region": [
+        1584,
+        768,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_07.png",
+      "alpha_bounds": [
+        195,
+        328,
+        333,
+        736
+      ]
+    },
+    {
+      "index": 8,
+      "region": [
+        0,
+        1536,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_08.png",
+      "alpha_bounds": [
+        196,
+        324,
+        331,
+        736
+      ]
+    },
+    {
+      "index": 9,
+      "region": [
+        528,
+        1536,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_09.png",
+      "alpha_bounds": [
+        191,
+        324,
+        337,
+        736
+      ]
+    },
+    {
+      "index": 10,
+      "region": [
+        1056,
+        1536,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_10.png",
+      "alpha_bounds": [
+        205,
+        324,
+        322,
+        736
+      ]
+    },
+    {
+      "index": 11,
+      "region": [
+        1584,
+        1536,
+        528,
+        768
+      ],
+      "file": "frames/driver_walk_11.png",
+      "alpha_bounds": [
+        205,
+        324,
+        323,
+        736
+      ]
+    }
+  ],
+  "group": "driver",
+  "atlas": "res://assets/zied_bmw/driver_walk/driver_walk.png",
+  "persistent_frame": null,
+  "on_finished": null
+}

@@ -1,0 +1,219 @@
+{
+  "animation": "smoke",
+  "fps": 12,
+  "loop": true,
+  "frame_size": [
+    512,
+    512
+  ],
+  "atlas_size": [
+    2048,
+    1536
+  ],
+  "pivot": [
+    256,
+    480
+  ],
+  "godot_offset": [
+    0.0,
+    -224.0
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "region": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "file": "frames/smoke_00.png",
+      "alpha_bounds": [
+        205,
+        391,
+        331,
+        480
+      ]
+    },
+    {
+      "index": 1,
+      "region": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "file": "frames/smoke_01.png",
+      "alpha_bounds": [
+        193,
+        368,
+        339,
+        480
+      ]
+    },
+    {
+      "index": 2,
+      "region": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "file": "frames/smoke_02.png",
+      "alpha_bounds": [
+        191,
+        338,
+        354,
+        480
+      ]
+    },
+    {
+      "index": 3,
+      "region": [
+        1536,
+        0,
+        512,
+        512
+      ],
+      "file": "frames/smoke_03.png",
+      "alpha_bounds": [
+        194,
+        313,
+        393,
+        480
+      ]
+    },
+    {
+      "index": 4,
+      "region": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "file": "frames/smoke_04.png",
+      "alpha_bounds": [
+        192,
+        286,
+        422,
+        480
+      ]
+    },
+    {
+      "index": 5,
+      "region": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "file": "frames/smoke_05.png",
+      "alpha_bounds": [
+        193,
+        277,
+        444,
+        480
+      ]
+    },
+    {
+      "index": 6,
+      "region": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "file": "frames/smoke_06.png",
+      "alpha_bounds": [
+        194,
+        258,
+        468,
+        480
+      ]
+    },
+    {
+      "index": 7,
+      "region": [
+        1536,
+        512,
+        512,
+        512
+      ],
+      "file": "frames/smoke_07.png",
+      "alpha_bounds": [
+        193,
+        277,
+        444,
+        480
+      ]
+    },
+    {
+      "index": 8,
+      "region": [
+        0,
+        1024,
+        512,
+        512
+      ],
+      "file": "frames/smoke_08.png",
+      "alpha_bounds": [
+        192,
+        286,
+        422,
+        480
+      ]
+    },
+    {
+      "index": 9,
+      "region": [
+        512,
+        1024,
+        512,
+        512
+      ],
+      "file": "frames/smoke_09.png",
+      "alpha_bounds": [
+        194,
+        313,
+        393,
+        480
+      ]
+    },
+    {
+      "index": 10,
+      "region": [
+        1024,
+        1024,
+        512,
+        512
+      ],
+      "file": "frames/smoke_10.png",
+      "alpha_bounds": [
+        191,
+        338,
+        354,
+        480
+      ]
+    },
+    {
+      "index": 11,
+      "region": [
+        1536,
+        1024,
+        512,
+        512
+      ],
+      "file": "frames/smoke_11.png",
+      "alpha_bounds": [
+        193,
+        368,
+        339,
+        480
+      ]
+    }
+  ],
+  "group": "effects",
+  "atlas": "res://assets/zied_bmw/smoke/smoke.png",
+  "persistent_frame": null,
+  "on_finished": null
+}
